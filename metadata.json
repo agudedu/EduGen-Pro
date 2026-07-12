@@ -1,0 +1,6 @@
+{
+  "name": "Generator Perangkat Pembelajaran",
+  "description": "Aplikasi profesional untuk menyusun perangkat pembelajaran otomatis (CP, TP, ATP, PROTA, PROMES, dan Modul Ajar) secara hierarkis berdasarkan kurikulum yang dipilih.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
